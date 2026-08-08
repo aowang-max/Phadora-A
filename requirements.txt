@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+openpyxl
+scipy
+pillow
+opencv-python
+PySide6
+pyinstaller

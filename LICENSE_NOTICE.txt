@@ -1,0 +1,7 @@
+Copyright (c) 2026.
+
+All rights reserved unless a separate LICENSE file is added by the author.
+
+This notice is intentionally conservative. Add an open-source license such as MIT,
+BSD-3-Clause, Apache-2.0, or GPL-3.0 only after deciding how the software should
+be distributed and reused.
